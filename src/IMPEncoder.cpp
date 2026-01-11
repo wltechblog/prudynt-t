@@ -289,7 +289,7 @@ void IMPEncoder::initProfile() {
   hal::apply_rc_overrides(chnAttr, rcMode, *stream);
 
   rcAttr->attrHSkip.hSkipAttr.skipType = IMP_Encoder_STYPE_N1X;
-  rcAttr->attrHSkip.hSkipAttr.m = rcAttr->maxGop - 1;
+  rcAttr->attrHSkip.hSkipAttr.m = 1;
   rcAttr->attrHSkip.hSkipAttr.n = 1;
   rcAttr->attrHSkip.hSkipAttr.maxSameSceneCnt = 0;
   rcAttr->attrHSkip.hSkipAttr.bEnableScenecut = 0;
